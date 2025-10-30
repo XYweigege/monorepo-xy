@@ -1,3 +1,11 @@
 node_modules
 .cspellcache
 /.cspellcache
+**/build
+**/dist
+**/es
+
+**/.dumi
+**/tmp
+
+
