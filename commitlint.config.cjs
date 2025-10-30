@@ -1,6 +1,6 @@
 /** @type {import('cz-git').UserConfig} */
 module.exports = {
-    parserPreset: 'conventional-changelog-conventionalcommits',
+    // parserPreset: 'conventional-changelog-conventionalcommits',
     extends: ['@commitlint/config-conventional'],
     prompt: {
         alias: { fd: 'docs: fix typos' },
