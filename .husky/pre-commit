@@ -2,4 +2,6 @@
 . "$(dirname -- "$0")/_/husky.sh"
 
 echo "husky: pre-commit hook running..."
+
+#用来检测commit message 是否符合规范
 pnpm lint:es
