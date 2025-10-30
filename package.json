@@ -1,0 +1,18 @@
+{
+    "name": "miaoma",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "lint:es": "eslint packages/**/*.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "devDependencies": {
+        "eslint": "9.6.0",
+        "@eslint/js": "9.6.0",
+        "typescript": "5.5.2",
+        "typescript-eslint": "7.14.1"
+    }
+}
