@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "husky: commit"
+
+#用来检测commit message 是否符合规范， 我要通过commitlint 去校验 符不符合我定义的commitlint.config.js定义的规范
+ npx commitlint --edit $1            

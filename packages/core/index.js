@@ -1,3 +1,3 @@
 console.log('111')
-const a = 10
-console.log(a)
+const ass = 10
+console.log(ass)
