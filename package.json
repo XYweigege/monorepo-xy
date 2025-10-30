@@ -1,9 +1,10 @@
 {
-    "name": "miaoma",
+    "name": "kevin-ui",
     "version": "1.0.0",
     "main": "index.js",
     "scripts": {
-        "lint:es": "eslint packages/**/*.js"
+        "lint:es": "eslint packages/**/*.js",
+        "spellcheck": "cspell lint --dot --gitignore --color --cache --show-suggestions \"(packages|apps)/**/*.@(html|js|cjs|mjs|ts|tsx|css|scss|md)\""
     },
     "keywords": [],
     "author": "",
